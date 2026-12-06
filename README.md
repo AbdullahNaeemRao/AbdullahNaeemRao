@@ -1,47 +1,143 @@
-### Hello World 👋 It's [Abdullah Naeem Rao](https://www.linkedin.com/in/abdullah-naeem-rao-30652b39a)
+<div align="center">
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdullah-naeem-rao-30652b39a) [![DEV Community](https://img.shields.io/badge/DEV.to-0A0A0A?logo=devdotto&logoColor=white)](https://dev.to/abdullahnaeemrao)
+# Hi, I'm Abdullah Naeem Rao 👋
 
-<br />
+<a href="https://abdullah-rao.vercel.app/">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&lines=Full-Stack+Software+Engineer;AI%2C+Computer+Vision+%26+3D+Spatial+Web+Builder;Turning+Operational+Bottlenecks+into+Production+SaaS" alt="Typing SVG" />
+</a>
 
-I am a Computer Engineering student at the University of Engineering and Technology (UET) Lahore.  
-I am passionate about programming and exploring the world of software development. I enjoy learning new technologies and improving my skills step by step.
-
-Apart from academics, I am enthusiastic about building practical projects and sharpening my problem-solving abilities.
-
-Let’s connect and learn together! ❤✌
-
-<img align="right" alt="GIF" src="https://media.giphy.com/media/USV0ym3bVWQJJmNu3N/giphy.gif" />
-
-**Talking about Personal Stuffs:**
-
-- 🔭 I am a Computer Engineering student.
-- 🌱 I am learning web development and programming.
-- 👯 I enjoy being part of developer communities and coding challenges.
-- 💬 I like sharing coding tips and learning from others.
-- 📫 You can connect with me on LinkedIn above.
-
-**Community**
-- Coding Enthusiasts
-- Student Developers Group
-
-<br clear="both" />
-
-# 🏆 Achievements & Badges:
-<p align="left">
-  <a href="https://dev.to/abdullahnaeemrao">
-    <img src="./hacktoberfest-2026.png" alt="Hacktoberfest 2026 Challenge Completion" width="110" />
+<p align="center">
+  <a href="https://abdullah-rao.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-abdullah--rao.vercel.app-0F172A?style=for-the-badge&logo=vercel&logoColor=38BDF8" alt="Portfolio" />
+  </a>
+  <a href="https://www.linkedin.com/in/abdullah-naeem-rao-30652b39a">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="https://dev.to/abdullahnaeemrao">
-    <img src="./writing-debut.png" alt="DEV Writing Debut" width="110" />
+    <img src="https://img.shields.io/badge/DEV.to-Articles-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white" alt="DEV Community" />
+  </a>
+  <a href="mailto:abdullahnaeemrao@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
 
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Heroku](https://img.shields.io/badge/heroku-%23430098.svg?style=for-the-badge&logo=heroku&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Google Cloud](https://img.shields.io/badge/Google%20Cloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%23563D7C.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Chart.js](https://img.shields.io/badge/chart.js-F5788D.svg?style=for-the-badge&logo=chart.js&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![MUI](https://img.shields.io/badge/MUI-%230081CB.svg?style=for-the-badge&logo=material-ui&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23000000.svg?style=for-the-badge&logo=npm&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Router](https://img.shields.io/badge/React_Router-CA4245.svg?style=for-the-badge&logo=react-router&logoColor=white) ![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white) ![RxJS](https://img.shields.io/badge/rxjs-%23B7178C.svg?style=for-the-badge&logo=reactivex&logoColor=white) ![SASS](https://img.shields.io/badge/SASS-hotpink.svg?style=for-the-badge&logo=SASS&logoColor=white) ![Webpack](https://img.shields.io/badge/webpack-%238DD6F9.svg?style=for-the-badge&logo=webpack&logoColor=black) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Yarn](https://img.shields.io/badge/yarn-%232C8EBB.svg?style=for-the-badge&logo=yarn&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Babel](https://img.shields.io/badge/Babel-F9DC3e?style=for-the-badge&logo=babel&logoColor=black)
+</div>
 
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=AbdullahNaeemRao&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=AbdullahNaeemRao&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=AbdullahNaeemRao&theme=dark&hide_border=false&include_all_commits=false&layout=compact)
+---
+
+### 🚀 About Me
+
+Most good software starts with a simple conversation. I enjoy sitting down with business owners and everyday users, identifying the manual bottlenecks slowing them down, and turning those problems into practical, scalable SaaS products.
+
+I am a **Full-Stack Software Engineer** working across the **Python** and **JavaScript/TypeScript** ecosystems while pursuing my **B.S. in Computer Engineering at UET Lahore**. Over the past few years, I have gone well beyond standard CRUD apps, taking products from rough ideas to deployed production systems across web, mobile, AI, and 3D spatial experiences.
+
+---
+
+### 🛠️ What I Build & Ship
+
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🌐 3D Gaussian Splatting & Spatial Web</h4>
+      <p>Built interactive browser-based walkthroughs using <b>Python, COLMAP, Three.js, and Next.js</b> to reconstruct real-world spaces into navigable 3D environments users can explore virtually.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h4>📷 Health Tech & Real-Time Camera AI</h4>
+      <p>Delivered full-stack web and mobile platforms for the health and fitness sector alongside real-time camera AI integrations, automated testing pipelines, and role-based user systems.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🔍 AI Search, Marketplaces & Tagging</h4>
+      <p>Engineered multi-vendor platforms featuring automated AI product and video tagging, semantic vector search, real-time messaging, and location-based discovery.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h4>📈 Growth, Technical SEO & GEO</h4>
+      <p>Software only matters if people find it. I build with technical SEO, <b>Generative Engine Optimization (GEO)</b> for AI search visibility, and Meta Ads integrations baked into the architecture.</p>
+    </td>
+  </tr>
+</table>
+
+---
+
+### 💻 Core Engineering Stack
+
+**Languages & Backend**  
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+
+**Frontend & Mobile**  
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![Redux](https://img.shields.io/badge/Redux-593D88?style=for-the-badge&logo=redux&logoColor=white)
+![Three.js](https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white)
+![Capacitor](https://img.shields.io/badge/Capacitor-119EFF?style=for-the-badge&logo=capacitor&logoColor=white)
+
+**AI, Computer Vision & Search**  
+![Gemini API](https://img.shields.io/badge/Gemini_API-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
+![OpenAI](https://img.shields.io/badge/LLM_Agents-412991?style=for-the-badge&logo=openai&logoColor=white)
+![OpenCV](https://img.shields.io/badge/Computer_Vision-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+![Scikit-Learn](https://img.shields.io/badge/Vector_Search_%26_NLP-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+
+**Databases, Cloud & Security**  
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL_/_pgvector-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
+![Google Cloud](https://img.shields.io/badge/Google_Cloud_Run-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![Cloudinary](https://img.shields.io/badge/Cloudinary-3448C5?style=for-the-badge&logo=cloudinary&logoColor=white)
+
+> **Security & Reliability:** Hardened backend architectures built with rate limiting, secure authentication flows, and strict defenses against SQL injection, XSS, and API abuse.
+
+---
+
+### 🏆 Achievements & Open Source
+
+<table>
+  <tr>
+    <td align="center" width="140">
+      <a href="https://dev.to/abdullahnaeemrao">
+        <img src="./hacktoberfest-2026.png" alt="Hacktoberfest 2026 Challenge Completion" width="100" />
+      </a>
+    </td>
+    <td align="center" width="140">
+      <a href="https://dev.to/abdullahnaeemrao">
+        <img src="./writing-debut.png" alt="DEV Writing Debut" width="100" />
+      </a>
+    </td>
+    <td valign="middle">
+      <b>Hacktoberfest 2026 Open-Source AI Challenge</b><br/>
+      Awarded by <b>DEV Community</b> & <b>Major League Hacking (MLH)</b> for building and publishing generative AI tools, including <i>SlothSell: The Zero-Effort AI Ad Writer</i> and <i>Spookify: The Ghost Story Generator</i>.<br/>
+      👉 <a href="https://dev.to/abdullahnaeemrao">Read my technical write-ups on DEV.to</a>
+    </td>
+  </tr>
+</table>
+
+---
+
+### 📊 GitHub Activity
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com/?user=AbdullahNaeemRao&theme=dark&hide_border=false&background=0D1117&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8" alt="GitHub Streak" />
+</div>
+
+---
+
+### 🤝 Let's Connect
+
+If you're a founder trying to automate a messy workflow, a team integrating AI or computer vision into a real product, or hiring a full-stack engineer who thinks about security and growth, reach out:
+
+* **Portfolio:** [abdullah-rao.vercel.app](https://abdullah-rao.vercel.app/)
+* **LinkedIn:** [linkedin.com/in/abdullah-naeem-rao-30652b39a](https://www.linkedin.com/in/abdullah-naeem-rao-30652b39a)
+* **Email:** [abdullahnaeemrao@gmail.com](mailto:abdullahnaeemrao@gmail.com)
