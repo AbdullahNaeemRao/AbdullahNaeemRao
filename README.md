@@ -43,5 +43,5 @@ Let’s connect and learn together! ❤✌
 
 # 📊 GitHub Stats:
 ![](https://github-readme-stats.vercel.app/api?username=AbdullahNaeemRao&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=AbdullahNaeemRao&theme=dark&hide_border=false)<br/>
+![](https://streak-stats.demolab.com/?user=AbdullahNaeemRao&theme=dark&hide_border=false)<br/>
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=AbdullahNaeemRao&theme=dark&hide_border=false&include_all_commits=false&layout=compact)
