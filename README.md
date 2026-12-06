@@ -27,9 +27,13 @@
 
 ### 🚀 About Me
 
+<img align="right" alt="Eat Sleep Code Repeat" src="https://media.giphy.com/media/USV0ym3bVWQJJmNu3N/giphy.gif" width="230" />
+
 Most good software starts with a simple conversation. I enjoy sitting down with business owners and everyday users, identifying the manual bottlenecks slowing them down, and turning those problems into practical, scalable SaaS products.
 
 I am a **Full-Stack Software Engineer** working across the **Python** and **JavaScript/TypeScript** ecosystems while pursuing my **B.S. in Computer Engineering at UET Lahore**. Over the past few years, I have gone well beyond standard CRUD apps, taking products from rough ideas to deployed production systems across web, mobile, AI, and 3D spatial experiences.
+
+<br clear="both" />
 
 ---
 
