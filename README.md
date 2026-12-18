@@ -2,13 +2,13 @@
 
 # Hi, I'm Abdullah Naeem Rao 👋
 
-<a href="https://abdullah-rao.vercel.app/">
+<a href="https://www.abdullahnaeemrao.me/">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&lines=Full-Stack+Software+Engineer;AI%2C+Computer+Vision+%26+3D+Spatial+Web+Builder;Turning+Operational+Bottlenecks+into+Production+SaaS" alt="Typing SVG" />
 </a>
 
 <p align="center">
-  <a href="https://abdullah-rao.vercel.app/">
-    <img src="https://img.shields.io/badge/Portfolio-abdullah--rao.vercel.app-0F172A?style=for-the-badge&logo=vercel&logoColor=38BDF8" alt="Portfolio" />
+  <a href="https://www.abdullahnaeemrao.me/">
+    <img src="https://img.shields.io/badge/Portfolio-abdullahnaeemrao.me-0F172A?style=for-the-badge&logo=googlechrome&logoColor=38BDF8" alt="Portfolio" />
   </a>
   <a href="https://www.linkedin.com/in/abdullah-naeem-rao-30652b39a">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
@@ -67,40 +67,40 @@ I am a **Full-Stack Software Engineer** working across the **Python** and **Java
 ### 💻 Core Engineering Stack
 
 **Languages & Backend**  
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white]
+[https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white]
+[https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white]
+[https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E]
+[https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white]
+[https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white]
+[https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white]
+[https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white]
+[https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white]
 
 **Frontend & Mobile**  
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Redux](https://img.shields.io/badge/Redux-593D88?style=for-the-badge&logo=redux&logoColor=white)
-![Three.js](https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white)
-![Capacitor](https://img.shields.io/badge/Capacitor-119EFF?style=for-the-badge&logo=capacitor&logoColor=white)
+[https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white]
+[https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB]
+[https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white]
+[https://img.shields.io/badge/Redux-593D88?style=for-the-badge&logo=redux&logoColor=white]
+[https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white]
+[https://img.shields.io/badge/Capacitor-119EFF?style=for-the-badge&logo=capacitor&logoColor=white]
 
 **AI, Computer Vision & Search**  
-![Gemini API](https://img.shields.io/badge/Gemini_API-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
-![OpenAI](https://img.shields.io/badge/LLM_Agents-412991?style=for-the-badge&logo=openai&logoColor=white)
-![OpenCV](https://img.shields.io/badge/Computer_Vision-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-![Scikit-Learn](https://img.shields.io/badge/Vector_Search_%26_NLP-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+[https://img.shields.io/badge/Gemini_API-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white]
+[https://img.shields.io/badge/LLM_Agents-412991?style=for-the-badge&logo=openai&logoColor=white]
+[https://img.shields.io/badge/Computer_Vision-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white]
+[https://img.shields.io/badge/Vector_Search_%26_NLP-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white]
 
 **Databases, Cloud & Security**  
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL_/_pgvector-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![Google Cloud](https://img.shields.io/badge/Google_Cloud_Run-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-![Cloudinary](https://img.shields.io/badge/Cloudinary-3448C5?style=for-the-badge&logo=cloudinary&logoColor=white)
+[https://img.shields.io/badge/PostgreSQL_/_pgvector-316192?style=for-the-badge&logo=postgresql&logoColor=white]
+[https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white]
+[https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white]
+[https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white]
+[https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white]
+[https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white]
+[https://img.shields.io/badge/Google_Cloud_Run-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white]
+[https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white]
+[https://img.shields.io/badge/Cloudinary-3448C5?style=for-the-badge&logo=cloudinary&logoColor=white]
 
 > **Security & Reliability:** Hardened backend architectures built with rate limiting, secure authentication flows, and strict defenses against SQL injection, XSS, and API abuse.
 
@@ -142,6 +142,6 @@ I am a **Full-Stack Software Engineer** working across the **Python** and **Java
 
 If you're a founder trying to automate a messy workflow, a team integrating AI or computer vision into a real product, or hiring a full-stack engineer who thinks about security and growth, reach out:
 
-* **Portfolio:** [abdullah-rao.vercel.app](https://abdullah-rao.vercel.app/)
+* **Portfolio:** [abdullahnaeemrao.me](https://www.abdullahnaeemrao.me/)
 * **LinkedIn:** [linkedin.com/in/abdullah-naeem-rao-30652b39a](https://www.linkedin.com/in/abdullah-naeem-rao-30652b39a)
 * **Email:** [abdullahnaeemrao@gmail.com](mailto:abdullahnaeemrao@gmail.com)
