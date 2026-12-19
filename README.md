@@ -10,7 +10,7 @@
   <a href="https://www.abdullahnaeemrao.me/">
     <img src="https://img.shields.io/badge/Portfolio-abdullahnaeemrao.me-0F172A?style=for-the-badge&logo=googlechrome&logoColor=38BDF8" alt="Portfolio" />
   </a>
-  <a href="https://www.linkedin.com/in/abdullah-naeem-rao-30652b39a">
+  <a href="https://www.linkedin.com/in/abdullahnaeemrao">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="https://dev.to/abdullahnaeemrao">
